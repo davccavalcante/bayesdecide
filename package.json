@@ -1,0 +1,165 @@
+{
+  "name": "@takk/bayesdecide",
+  "version": "1.0.0",
+  "description": "BayesDecide: Bayesian multi-armed bandits for continuous prompt experimentation. Thompson sampling routes more traffic to the prompt variant that looks best while staying calibrated, and a stopping rule promotes a winner without waiting for a fixed-N A/B test. A zero-runtime-dependency, TypeScript-first decision layer for Massive Intelligence (IM) infrastructure and non-human entities, with a Beta-Bernoulli arm for rewards in [0,1], a Gaussian arm for unbounded metrics like latency or cost, per-cohort categorical context, best-arm identification, a Bayesian stopping heuristic plus an anytime-valid confidence-sequence stopping mode, an advisory promotion engine, time-decay, a tamper-evident audit trail, a framework-agnostic prompt-router adapter, an acceleration calculator, and a node-free core that runs in Node, edge runtimes, and the browser, with optional peers @takk/keymesh and @takk/modelchain.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "David C Cavalcante <davcavalcante@proton.me> (https://takk.ag)",
+  "homepage": "https://github.com/davccavalcante/bayesdecide",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/davccavalcante/bayesdecide.git"
+  },
+  "bugs": {
+    "url": "https://github.com/davccavalcante/bayesdecide/issues"
+  },
+  "keywords": [
+    "bayesian",
+    "bandit",
+    "multi-armed-bandit",
+    "thompson-sampling",
+    "prompt-experimentation",
+    "ab-testing",
+    "experimentation",
+    "beta-bernoulli",
+    "best-arm",
+    "sequential-testing",
+    "contextual-bandit",
+    "prompt-engineering",
+    "conjugate-prior",
+    "mcp",
+    "edge",
+    "llm",
+    "zero-dependency",
+    "typescript"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@10.34.1",
+  "bin": {
+    "bayesdecide": "./dist/cli/index.js"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+      "require": { "types": "./dist/index.d.cts", "default": "./dist/index.cjs" }
+    },
+    "./beta": {
+      "import": { "types": "./dist/beta/index.d.ts", "default": "./dist/beta/index.js" },
+      "require": { "types": "./dist/beta/index.d.cts", "default": "./dist/beta/index.cjs" }
+    },
+    "./adapter": {
+      "import": { "types": "./dist/adapter/index.d.ts", "default": "./dist/adapter/index.js" },
+      "require": { "types": "./dist/adapter/index.d.cts", "default": "./dist/adapter/index.cjs" }
+    },
+    "./calculator": {
+      "import": { "types": "./dist/calculator/index.d.ts", "default": "./dist/calculator/index.js" },
+      "require": { "types": "./dist/calculator/index.d.cts", "default": "./dist/calculator/index.cjs" }
+    },
+    "./normal": {
+      "import": { "types": "./dist/normal/index.d.ts", "default": "./dist/normal/index.js" },
+      "require": { "types": "./dist/normal/index.d.cts", "default": "./dist/normal/index.cjs" }
+    },
+    "./registry": {
+      "import": { "types": "./dist/registry/index.d.ts", "default": "./dist/registry/index.js" },
+      "require": { "types": "./dist/registry/index.d.cts", "default": "./dist/registry/index.cjs" }
+    },
+    "./store": {
+      "import": { "types": "./dist/store/index.d.ts", "default": "./dist/store/index.js" },
+      "require": { "types": "./dist/store/index.d.cts", "default": "./dist/store/index.cjs" }
+    },
+    "./sampler": {
+      "import": { "types": "./dist/sampler/index.d.ts", "default": "./dist/sampler/index.js" },
+      "require": { "types": "./dist/sampler/index.d.cts", "default": "./dist/sampler/index.cjs" }
+    },
+    "./bestarm": {
+      "import": { "types": "./dist/bestarm/index.d.ts", "default": "./dist/bestarm/index.js" },
+      "require": { "types": "./dist/bestarm/index.d.cts", "default": "./dist/bestarm/index.cjs" }
+    },
+    "./promotion": {
+      "import": { "types": "./dist/promotion/index.d.ts", "default": "./dist/promotion/index.js" },
+      "require": { "types": "./dist/promotion/index.d.cts", "default": "./dist/promotion/index.cjs" }
+    },
+    "./sequential": {
+      "import": { "types": "./dist/sequential/index.d.ts", "default": "./dist/sequential/index.js" },
+      "require": { "types": "./dist/sequential/index.d.cts", "default": "./dist/sequential/index.cjs" }
+    },
+    "./evaluator": {
+      "import": { "types": "./dist/evaluator/index.d.ts", "default": "./dist/evaluator/index.js" },
+      "require": { "types": "./dist/evaluator/index.d.cts", "default": "./dist/evaluator/index.cjs" }
+    },
+    "./decay": {
+      "import": { "types": "./dist/decay/index.d.ts", "default": "./dist/decay/index.js" },
+      "require": { "types": "./dist/decay/index.d.cts", "default": "./dist/decay/index.cjs" }
+    },
+    "./audit": {
+      "import": { "types": "./dist/audit/index.d.ts", "default": "./dist/audit/index.js" },
+      "require": { "types": "./dist/audit/index.d.cts", "default": "./dist/audit/index.cjs" }
+    },
+    "./node": {
+      "import": { "types": "./dist/node/index.d.ts", "default": "./dist/node/index.js" },
+      "require": { "types": "./dist/node/index.d.cts", "default": "./dist/node/index.cjs" }
+    },
+    "./edge": {
+      "import": { "types": "./dist/edge/index.d.ts", "default": "./dist/edge/index.js" },
+      "require": { "types": "./dist/edge/index.d.cts", "default": "./dist/edge/index.cjs" }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "NOTICE",
+    "CHANGELOG.md",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "clean": "rm -rf dist coverage .tsbuildinfo",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check src tests",
+    "lint:fix": "biome check --write src tests",
+    "format": "biome format --write src tests",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "publint": "publint",
+    "attw": "attw --pack --ignore-rules=no-resolution",
+    "size": "size-limit",
+    "smoke:dist": "node scripts/smoke-dist.mjs",
+    "prepack": "pnpm run build",
+    "verify": "pnpm run lint && pnpm run typecheck && pnpm run test && pnpm run build && pnpm run smoke:dist && pnpm run publint"
+  },
+  "peerDependencies": {
+    "@takk/keymesh": "^1.0.0",
+    "@takk/modelchain": "^1.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@takk/keymesh": { "optional": true },
+    "@takk/modelchain": { "optional": true }
+  },
+  "devDependencies": {
+    "@arethetypeswrong/cli": "^0.18.3",
+    "@biomejs/biome": "^2.5.0",
+    "@size-limit/preset-small-lib": "^12.1.0",
+    "@types/node": "^25.9.3",
+    "@vitest/coverage-v8": "^4.1.9",
+    "publint": "^0.3.21",
+    "size-limit": "^12.1.0",
+    "tsup": "^8.5.1",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.9"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

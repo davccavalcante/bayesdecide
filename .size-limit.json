@@ -1,0 +1,31 @@
+[
+  {
+    "name": "core facade (esm)",
+    "path": "dist/index.js",
+    "import": "{ createExperiment }",
+    "limit": "7 KB"
+  },
+  {
+    "name": "normal arm (esm)",
+    "path": "dist/normal/index.js",
+    "import": "{ NormalPosterior }",
+    "limit": "5 KB"
+  },
+  {
+    "name": "anytime-valid (esm)",
+    "path": "dist/sequential/index.js",
+    "import": "{ decideStopAnytimeValid }",
+    "limit": "4 KB"
+  },
+  {
+    "name": "edge barrel (esm)",
+    "path": "dist/edge/index.js",
+    "limit": "9 KB"
+  },
+  {
+    "name": "node store (esm)",
+    "path": "dist/node/index.js",
+    "limit": "2 KB",
+    "ignore": ["fs", "path", "node:fs", "node:path"]
+  }
+]
